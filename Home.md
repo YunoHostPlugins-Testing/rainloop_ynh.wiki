@@ -1,1 +1,3 @@
-Welcome to the rainloop_ynh wiki!
+Work in progress: 
+- [Issues](https://github.com/scith/rainloop_ynh/issues)
+
